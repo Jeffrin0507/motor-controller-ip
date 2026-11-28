@@ -1,0 +1,9 @@
+[2026-11-28 08:21:37 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+PASS: High-side activated
+Measured deadband interval: 2 clock cycles
+PASS: Exact deadband duration
+DEADBAND TEST COMPLETED
+testbench.sv:97: $finish called at 116000 (1ps)
+Finding VCD file...
+No *.vcd file found. EPWave will not open. Did you use '$dumpfile("dump.vcd"); $dumpvars;'?
+Done

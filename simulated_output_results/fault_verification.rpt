@@ -1,0 +1,16 @@
+[2026-11-28 08:52:06 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+VCD info: dumpfile fault_verification.vcd opened for output.
+PASS: Controller active before fault
+PWM outputs immediately shut down
+fault_out = 1
+PASS: Overcurrent fault indication
+PASS: Immediate overcurrent shutdown
+PASS: Fault remains latched
+PASS: Active fault has priority over clear
+PASS: Fault cleared after input deassertion
+PASS: Fault verification completed
+testbench.sv:190: $finish called at 3235000 (1ps)
+Finding VCD file...
+./fault_verification.vcd
+[2026-11-28 08:52:07 UTC] Opening EPWave...
+Done

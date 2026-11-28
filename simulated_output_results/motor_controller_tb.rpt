@@ -1,0 +1,48 @@
+[2026-11-28 08:54:32 UTC] iverilog '-Wall' '-g2012' design.sv testbench.sv  && unbuffer vvp a.out  
+VCD info: dumpfile motor_controller.vcd opened for output.
+------------------------------------
+ MOTOR CONTROLLER IP TESTBENCH
+------------------------------------
+
+TEST 1: Reset
+PASS: Reset completed
+
+TEST 2: PWM and Soft Start
+PASS: PWM counter and soft start
+
+TEST 3: PWM Output Activity
+PASS: PWM output activity detected
+
+TEST 4: BLDC Hall Commutation
+PASS: Six valid Hall states
+
+TEST 5: Invalid Hall State
+PASS: Invalid Hall state
+
+TEST 6: Overcurrent Protection
+PASS: Overcurrent shutdown
+PASS: Fault clear
+
+TEST 7: Overvoltage Protection
+PASS: Overvoltage protection
+
+TEST 8: Overtemperature Detection
+PASS: Overtemperature detection
+
+TEST 9: Motor Stall Detection
+PASS: Motor stall detection
+
+TEST 10: Watchdog Timeout
+PASS: Watchdog timeout
+
+TEST 11: Speed Feedback
+PASS: Speed feedback
+
+------------------------------------
+ ALL TESTS PASSED
+------------------------------------
+testbench.sv:547: $finish called at 10816000 (1ps)
+Finding VCD file...
+./motor_controller.vcd
+[2026-11-28 08:54:32 UTC] Opening EPWave...
+Done

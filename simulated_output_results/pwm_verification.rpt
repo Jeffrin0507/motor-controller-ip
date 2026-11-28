@@ -1,0 +1,25 @@
+VCD info: dumpfile pwm_verification.vcd opened for output.
+--------------------------------
+Duty input       : 64
+PWM period       : 510 clocks
+PWM high time    : 129 clocks
+Measured duty    : 25.29%
+PASS: PWM period
+PASS: PWM high-time
+--------------------------------
+Duty input       : 128
+PWM period       : 510 clocks
+PWM high time    : 257 clocks
+Measured duty    : 50.39%
+PASS: PWM period
+PASS: PWM high-time
+--------------------------------
+Duty input       : 192
+PWM period       : 510 clocks
+PWM high time    : 385 clocks
+Measured duty    : 75.49%
+PASS: PWM period
+PASS: PWM high-time
+--------------------------------
+PWM VERIFICATION COMPLETED
+--------------------------------

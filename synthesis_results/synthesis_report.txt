@@ -1,0 +1,246 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Sat Nov 28 15:11:08 2026
+# Process ID: 13824
+# Current directory: C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.runs/synth_1
+# Command line: vivado.exe -log pwm_controller_adv.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source pwm_controller_adv.tcl
+# Log file: C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.runs/synth_1/pwm_controller_adv.vds
+# Journal file: C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.runs/synth_1\vivado.jou
+# Running On: Jeffrin, OS: Windows, CPU Frequency: 2611 MHz, CPU Physical cores: 8, Host memory: 16802 MB
+#-----------------------------------------------------------
+source pwm_controller_adv.tcl -notrace
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 474.730 ; gain = 179.648
+Command: read_checkpoint -auto_incremental -incremental {C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/utils_1/imports/synth_1/pwm_controller_adv.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/utils_1/imports/synth_1/pwm_controller_adv.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top pwm_controller_adv -part xc7a35tcpg236-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7a35t'
+INFO: [Device 21-403] Loading part xc7a35tcpg236-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1792
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 1310.953 ; gain = 440.820
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'pwm_controller_adv' [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/sources_1/new/motor_control.v:475]
+INFO: [Synth 8-6157] synthesizing module 'fault_monitor' [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/sources_1/new/motor_control.v:32]
+INFO: [Synth 8-6155] done synthesizing module 'fault_monitor' (0#1) [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/sources_1/new/motor_control.v:32]
+INFO: [Synth 8-6157] synthesizing module 'pwm_timebase' [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/sources_1/new/motor_control.v:139]
+INFO: [Synth 8-6155] done synthesizing module 'pwm_timebase' (0#1) [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/sources_1/new/motor_control.v:139]
+INFO: [Synth 8-6157] synthesizing module 'motor_commutation' [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/sources_1/new/motor_control.v:365]
+INFO: [Synth 8-6155] done synthesizing module 'motor_commutation' (0#1) [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/sources_1/new/motor_control.v:365]
+INFO: [Synth 8-6157] synthesizing module 'deadband_gen' [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/sources_1/new/motor_control.v:285]
+INFO: [Synth 8-6155] done synthesizing module 'deadband_gen' (0#1) [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/sources_1/new/motor_control.v:285]
+INFO: [Synth 8-6155] done synthesizing module 'pwm_controller_adv' (0#1) [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/sources_1/new/motor_control.v:475]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1422.086 ; gain = 551.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1422.086 ; gain = 551.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1422.086 ; gain = 551.953
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1422.086 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/constrs_1/new/motor_control.xdc]
+Finished Parsing XDC File [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/constrs_1/new/motor_control.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.srcs/constrs_1/new/motor_control.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/pwm_controller_adv_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/pwm_controller_adv_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1452.699 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1452.699 ; gain = 0.000
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7a35tcpg236-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    8 Bit       Adders := 8     
+	   2 Input    4 Bit       Adders := 3     
++---Registers : 
+	                8 Bit    Registers := 9     
+	                4 Bit    Registers := 6     
+	                1 Bit    Registers := 18    
++---Muxes : 
+	   2 Input    8 Bit        Muxes := 7     
+	   2 Input    4 Bit        Muxes := 6     
+	   2 Input    3 Bit        Muxes := 5     
+	   2 Input    1 Bit        Muxes := 37    
+	   3 Input    1 Bit        Muxes := 1     
+	   7 Input    1 Bit        Muxes := 4     
+	   8 Input    1 Bit        Muxes := 2     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 90 (col length:60)
+BRAMs: 100 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:24 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:29 ; elapsed = 00:00:31 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:30 ; elapsed = 00:00:32 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:35 ; elapsed = 00:00:38 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:35 ; elapsed = 00:00:38 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:35 ; elapsed = 00:00:38 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:35 ; elapsed = 00:00:38 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:35 ; elapsed = 00:00:38 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:35 ; elapsed = 00:00:38 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |     4|
+|3     |LUT1   |     5|
+|4     |LUT2   |    21|
+|5     |LUT3   |    19|
+|6     |LUT4   |    56|
+|7     |LUT5   |    37|
+|8     |LUT6   |    42|
+|9     |FDRE   |   104|
+|10    |FDSE   |     2|
+|11    |IBUF   |    53|
+|12    |OBUF   |    34|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:35 ; elapsed = 00:00:38 . Memory (MB): peak = 1452.699 ; gain = 582.566
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:25 ; elapsed = 00:00:35 . Memory (MB): peak = 1452.699 ; gain = 551.953
+Synthesis Optimization Complete : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 1452.699 ; gain = 582.566
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1454.637 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 4 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1458.270 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: a59feeab
+INFO: [Common 17-83] Releasing license: Synthesis
+31 Infos, 1 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:41 ; elapsed = 00:00:45 . Memory (MB): peak = 1458.270 ; gain = 979.578
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1458.270 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/J J JEFFRIN JOSE/pwm_motor_control/pwm_motor_control.runs/synth_1/pwm_controller_adv.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file pwm_controller_adv_utilization_synth.rpt -pb pwm_controller_adv_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Nov 28 15:12:07 2026...
