@@ -8,6 +8,25 @@ The controller is designed to generate complementary PWM signals for motor contr
 
 The RTL design is functionally verified using Icarus Verilog and EPWave. FPGA synthesis is performed using Xilinx Vivado 2023.2, targeting the Artix-7 FPGA family.
 
+## Problem
+Software Latency Risks: Relying on software to detect faults is too slow in motor drive , risking immediate, catastrophic hardware destruction from overcurrent or short circuits.
+
+Lack of Integral Safety: Generic PWM solutions lack native deadband generation and dedicated hardware watchdogs, leading to complex and error-prone external circuitry.
+
+SoC-Level Integration: Proposes a unified, chip-level architecture that integrates the control logic and safety blocks onto a single piece of silicon, significantly reducing PCB routing complexity.
+
+Minimized Propagation Delay: Eliminates software-to-hardware communication bottlenecks by executing real-time fault gating and deadband control natively in hardware at the sub-microsecond level.
+
+## Solution
+
+Unified SoC Architecture: Delivers a silicon-ready, hardware-autonomous PWM controller IP designed for high-precision, center-aligned automotive motor drives.
+
+Zero-Latency Protection: Bypasses slow software loops by routing fault sensors directly to hardware latches for sub-microsecond emergency shutdowns.
+
+Integrated Circuit Safeguards: Integrates a programmable deadband generator and soft-start engine to eliminate inverter short-circuits and suppress high inrush currents.
+
+Streamlined SoC Telemetry: Consolidates encoder speed feedback and multi-fault diagnostics into a single 8-bit status vector to minimize CPU processing overhead.
+
 ## Key Features
 
 - **PWM Generation:** Configurable PWM generation with duty-cycle control.
@@ -214,4 +233,5 @@ The simulation and synthesis results provide an initial foundation for further d
 ---
 
 **Project:** ASIC-Oriented Design of Motor Controller IP
+**Track:** Digital Frontier
 **Hackathon:** Silicon Sprint 2026
